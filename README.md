@@ -1,0 +1,1 @@
+# reddit-open-only-image-firefox-addon
